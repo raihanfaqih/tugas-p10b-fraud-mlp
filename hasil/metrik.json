@@ -1,0 +1,123 @@
+{
+  "konfigurasi": {
+    "hidden_layers": [
+      32
+    ],
+    "aktivasi_hidden": "tanh",
+    "aktivasi_output": "sigmoid",
+    "learning_rate": 0.01,
+    "momentum": 0.95,
+    "batch_size": 64,
+    "max_epochs": 100,
+    "patience": 10,
+    "seed": 42,
+    "jumlah_fitur": 19,
+    "jumlah_parameter": 673,
+    "class_weight": {
+      "w_neg": 0.5276,
+      "w_pos": 9.5628
+    }
+  },
+  "gradient_check_rel_error": 2.487e-10,
+  "eksperimen_momentum": {
+    "beta": 0.95,
+    "epochs_run": 20,
+    "best_epoch": 10,
+    "best_val_loss": 0.2679,
+    "threshold": 0.94,
+    "val_f1": 0.7211,
+    "precision": 0.7013,
+    "recall": 0.6923,
+    "f1": 0.6968,
+    "pr_auc": 0.7281,
+    "confusion_matrix": [
+      [
+        1399,
+        23
+      ],
+      [
+        24,
+        54
+      ]
+    ]
+  },
+  "eksperimen_tanpa_momentum": {
+    "beta": 0.0,
+    "epochs_run": 100,
+    "best_epoch": 100,
+    "best_val_loss": 0.2687,
+    "threshold": 0.94,
+    "val_f1": 0.7172,
+    "precision": 0.6806,
+    "recall": 0.6282,
+    "f1": 0.6533,
+    "pr_auc": 0.7042,
+    "confusion_matrix": [
+      [
+        1399,
+        23
+      ],
+      [
+        29,
+        49
+      ]
+    ]
+  },
+  "contoh_false_negative": [
+    {
+      "transaction_id": "TX007577",
+      "amount_idr": 357300,
+      "hour": 12,
+      "merchant_category": "groceries",
+      "channel": "online",
+      "amount_to_avg_ratio": 1.732,
+      "is_foreign": 0,
+      "new_device": 0,
+      "prob_fraud": 0.0473
+    },
+    {
+      "transaction_id": "TX003169",
+      "amount_idr": 486700,
+      "hour": 2,
+      "merchant_category": "electronics",
+      "channel": "pos",
+      "amount_to_avg_ratio": 1.334,
+      "is_foreign": 0,
+      "new_device": 0,
+      "prob_fraud": 0.3124
+    },
+    {
+      "transaction_id": "TX006507",
+      "amount_idr": 244200,
+      "hour": 3,
+      "merchant_category": "electronics",
+      "channel": "pos",
+      "amount_to_avg_ratio": 0.867,
+      "is_foreign": 0,
+      "new_device": 0,
+      "prob_fraud": 0.461
+    },
+    {
+      "transaction_id": "TX001607",
+      "amount_idr": 83200,
+      "hour": 4,
+      "merchant_category": "groceries",
+      "channel": "online",
+      "amount_to_avg_ratio": 1.642,
+      "is_foreign": 0,
+      "new_device": 0,
+      "prob_fraud": 0.5023
+    },
+    {
+      "transaction_id": "TX002757",
+      "amount_idr": 298300,
+      "hour": 4,
+      "merchant_category": "electronics",
+      "channel": "online",
+      "amount_to_avg_ratio": 0.759,
+      "is_foreign": 0,
+      "new_device": 1,
+      "prob_fraud": 0.5431
+    }
+  ]
+}
